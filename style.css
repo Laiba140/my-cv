@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#e3f2fd,#f5f7fa);
+    min-height:100vh;
+    padding:30px;
+}
+
+.resume-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:320px 1fr;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.sidebar{
+    background:linear-gradient(180deg,#0f172a,#1e3a8a);
+    color:white;
+    padding:35px;
+}
+
+.profile{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.profile-img img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.profile h1{
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.profile p{
+    color:#cbd5e1;
+}
+
+.section{
+    margin-bottom:30px;
+}
+
+.section h2{
+    font-size:20px;
+    margin-bottom:15px;
+    border-bottom:2px solid rgba(255,255,255,0.3);
+    padding-bottom:8px;
+}
+
+.section ul{
+    list-style:none;
+}
+
+.section ul li{
+    margin-bottom:10px;
+    padding:10px;
+    background:rgba(255,255,255,0.08);
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.section ul li:hover{
+    transform:translateX(8px);
+    background:rgba(255,255,255,0.15);
+}
+
+.main-content{
+    padding:40px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#0ea5e9);
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:30px;
+}
+
+.hero h2{
+    margin-bottom:15px;
+}
+
+.main-content section{
+    margin-bottom:30px;
+}
+
+.main-content h2{
+    color:#1e3a8a;
+    margin-bottom:15px;
+    position:relative;
+}
+
+.main-content h2::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:60px;
+    height:4px;
+    background:#2563eb;
+    border-radius:10px;
+}
+
+.card{
+    background:#f8fafc;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:15px;
+    border-left:5px solid #2563eb;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(37,99,235,0.15);
+}
+
+.card h3{
+    color:#0f172a;
+    margin-bottom:8px;
+}
+
+.card p{
+    color:#555;
+    line-height:1.7;
+}
+
+@media(max-width:768px){
+
+    .resume-container{
+        grid-template-columns:1fr;
+    }
+
+    .sidebar{
+        text-align:center;
+    }
+
+    .main-content{
+        padding:25px;
+    }
+
+    .profile-img img{
+        width:140px;
+        height:140px;
+    }
+}
